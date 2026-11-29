@@ -1,0 +1,8 @@
+[
+  {"id": "EP-poprawny", "wartosc": "nowy@example.com", "wynik": "OK"},
+  {"id": "EP-bez-malpy", "wartosc": "jan.example.com", "wynik": "BLAD"},
+  {"id": "EP-bez-domeny", "wartosc": "jan@", "wynik": "BLAD"},
+  {"id": "EP-bez-nazwy", "wartosc": "@example.com", "wynik": "BLAD"},
+  {"id": "EP-dwie-malpy", "wartosc": "jan@@example.com", "wynik": "BLAD"},
+  {"id": "EP-pusty", "wartosc": "", "wynik": "BLAD"}
+]
