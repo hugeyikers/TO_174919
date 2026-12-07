@@ -1,0 +1,26 @@
+Zadanie 3
+
+Kompletna tablica decyzyjna składa się z 24 kolumn.
+Wynika to z faktu, że występują tu 3 warunki logiczne, z których każdy może przyjąć jedną z 2 opcji: tak albo nie.
+Daje to 2 * 2 * 2 = 8 możliwych zestawień. Dodatkowo metoda dostawy ma 3 warianty: kurier, paczkomat lub odbiór osobisty.
+Po przemnożeniu tych wartości (8 * 3) otrzymujemy łącznie 24 kolumny.
+
+
+
+Zadanie 4
+Odjęcie 10% rabatu od kwoty 0.05 zł daje dokładnie 0.045 zł, czyli wartość z połową grosza.
+Specyfikacja zakłada zaokrąglanie kwot do pełnych groszy, nie precyzuje jednak, w którą stronę należy zaokrąglić wynik kończący się dokładnie na pół grosza.
+
+Weryfikacja w aplikacji SklepTO (kwota 0.05 zł, aktywna karta stałego klienta, brak kodu rabatowego):
+- Rabat: 10%
+- Koszt dostawy: 0.00 zł
+- Do zapłaty: 0.05 zł
+
+System zaokrąglił wynik 0.045 zł w górę do 0.05 zł. W efekcie posiadacz karty stałego klienta w praktyce nie otrzymał żadnej zniżki.
+
+
+Pytanie do analityka:
+
+Jaką regułę zaokrąglania należy stosować, gdy kwota po rabacie kończy się na pół grosza (np. 0.045 zł przy zamówieniu za 0.05 zł ze zniżką 10%) –
+czy system powinien zaokrąglać ją w górę do 0.05 zł, czy w dół do 0.04 zł z korzyścią dla kupującego? Czy akceptowalna jest sytuacja, w której przy
+tak niskiej kwocie naliczony rabat 10% w ogóle nie zmniejsza ceny końcowej?
