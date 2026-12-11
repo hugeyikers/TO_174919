@@ -1,0 +1,5 @@
+id;imie;nazwisko;kod;oczekiwany_blad
+TC-ZAM-03-brak-imienia;;Kowalski;10-001;Error: First Name is required
+TC-ZAM-04-brak-nazwiska;Jan;;10-001;Error: Last Name is required
+TC-ZAM-05-brak-kodu;Jan;Kowalski;;Error: Postal Code is required
+TC-ZAM-06-wszystkie-puste;;;;Error: First Name is required

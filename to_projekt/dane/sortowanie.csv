@@ -1,0 +1,5 @@
+id;wartosc;etykieta;kryterium;odwrotnie
+TC-SRT-01-nazwa-az;az;Name (A to Z);nazwa;nie
+TC-SRT-02-nazwa-za;za;Name (Z to A);nazwa;tak
+TC-SRT-03-cena-rosnaco;lohi;Price (low to high);cena;nie
+TC-SRT-04-cena-malejaco;hilo;Price (high to low);cena;tak

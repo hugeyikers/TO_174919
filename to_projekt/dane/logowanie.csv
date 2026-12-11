@@ -1,0 +1,6 @@
+id;login;haslo;oczekiwany_blad
+TC-LOG-02-zablokowany;locked_out_user;secret_sauce;Epic sadface: Sorry, this user has been locked out.
+TC-LOG-03-bledne-haslo;standard_user;zle_haslo;Epic sadface: Username and password do not match any user in this service
+TC-LOG-04-nieistniejacy-login;nieznany_user;secret_sauce;Epic sadface: Username and password do not match any user in this service
+TC-LOG-05-pusty-login;;secret_sauce;Epic sadface: Username is required
+TC-LOG-06-puste-haslo;standard_user;;Epic sadface: Password is required
